@@ -9,7 +9,9 @@ slides.forEach((slide,index)=>{
   }
   if(isActivity){
     slide.activity=true;
-    slide.html=`<div class="activity-shell"><span class="activity-badge">Atividade</span>${slide.html}</div>`;
+    const task=slide.task||'Leia o enunciado e resolva todos os itens apresentados.';
+    const deliverable=slide.deliverable||'Apresente a resposta e explique o raciocínio utilizado.';
+    slide.html=`<div class="activity-shell"><span class="activity-badge">Atividade</span><div class="task-brief"><div><span>O que fazer</span><strong>${task}</strong></div><div><span>O que entregar ou responder</span><strong>${deliverable}</strong></div></div>${slide.html}</div>`;
   }
   preparedSlides.push(slide);
 });
