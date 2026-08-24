@@ -1,4 +1,5 @@
 'use strict';
+document.body.classList.add('js-course');
 const tasks={
 'Prática — maior ou igual':['Compare as idades 18 e 16 com o limite 18 usando > e >=.','Entregue o código, os quatro resultados booleanos e explique o efeito do sinal de igualdade.'],
 'Atividade — compra possível':['Use preco = 80 e saldo = 100 para decidir se a compra pode ser realizada.','Entregue o código com a comparação saldo >= preco e a mensagem exibida para aprovação ou recusa.'],

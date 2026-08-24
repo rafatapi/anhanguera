@@ -1,4 +1,5 @@
 'use strict';
+document.body.classList.add('js-course');
 const tasks={
 'Atividade — números pares':['Crie um for que mostre os números pares de 2 até 20, avançando de dois em dois.','Entregue o código JavaScript e a sequência completa exibida no Console.'],
 'Atividade — contagem na página':['Crie uma página que mostre os números de 1 até 10, um por linha.','Entregue HTML e JavaScript usando for, getElementById e innerHTML.'],
