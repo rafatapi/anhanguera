@@ -14,6 +14,10 @@ body{background:#fff!important;color:var(--ink)!important}.app{background:linear
 .task-brief{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 22px}.task-brief>div{background:#202020;color:#fff;padding:15px 19px;border-left:7px solid #fff}.task-brief span{display:block;color:#ffb58b;text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:800;margin-bottom:6px}.task-brief strong{display:block;font-size:clamp(18px,1.4vw,24px);line-height:1.3}.slide:has(.activity-shell){align-content:start!important;overflow:auto}.slide:has(.activity-shell) .grid-2,.slide:has(.activity-shell) .grid-3,.slide:has(.activity-shell) .exercise{margin-top:17px}.slide:has(.activity-shell) h2{font-size:clamp(44px,4.8vw,76px)!important}@media(max-width:850px){.task-brief{grid-template-columns:1fr}.task-brief strong{font-size:18px}}
 
 body:has(.portal){margin:0}.portal{box-sizing:border-box;min-height:0}
+body.math-truth .slide:has(.truth-table){padding-top:18px!important;padding-bottom:18px!important}
+body.math-truth .slide:has(.truth-table) h2{font-size:clamp(42px,4.8vw,66px)!important}
+body.math-truth .truth-table{margin-top:8px!important;border-spacing:5px!important;font-size:clamp(27px,2.5vw,36px)!important}
+body.math-truth .truth-table td{padding:2px!important}
 /* Escala vertical para os títulos e exemplos mais extensos de JavaScript. */
 body.js-course .slide h1{font-size:clamp(58px,9vh,112px)!important;line-height:.88!important;max-width:1050px!important}
 body.js-course .slide h2{font-size:clamp(46px,7vh,82px)!important;line-height:.94!important}
